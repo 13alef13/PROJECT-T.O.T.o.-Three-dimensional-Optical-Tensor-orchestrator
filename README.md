@@ -6,7 +6,7 @@ Due to recent changes in the project, the work posted here requires adjustment.
 
 ### "Processing data at the speed of light resonance."
 
-Technology Core: Bosonic Optical Tensor Quantum Processor. Conceptually designed as a cryogenics-free, solid-state Bosonic Quantum Coprocessor operating on continuous variables (Continuous-Variable Quantum Computing) utilizing an ultra-pure monocrystalline diamond matrix. The device is engineered for instantaneous hardware-accelerated tensor matrix multiplication and high-throughput multi-dimensional contextual data processing via 6-axis spatial infrared wavefront interference synthesis within the three-dimensional geometric structure of the core.
+Technology Core: Hybrid Coherent Optical / Bosonic Tensor Processor built around a room-temperature, single-crystal Type IIa diamond cube (1.0 mm). In continuous-wave mode (Lite), it acts as a linear analog wave accelerator using 6-axis IR interference at 1560 nm. In pulsed 50 fs mode (Pro), peak intensity at the central antinode reaches the Kerr nonlinearity threshold for continuous-variable bosonic interactions.
 
 **Designed & Engineered by:** deadhead (Engineering Bureau 13/13) & Gemini Pro (Google AI)
 
@@ -215,7 +215,7 @@ analyzers (4 × [PBS, λ/4, 4 InGaAs photodiodes]: measuring S0, S1, S2, S3) -> 
 
 ### "Обработка данных со скоростью светового резонанса."
 
-Суть технологии: Бозонный Оптический Тензорный Квантовый Процессор. Концептуально представляет собой бескриогенный твердотельный Бозонный Квантовый Сопроцессор на непрерывных переменных (Continuous-Variable Quantum Computing) на базе сверхчистого монокристаллического алмаза. Устройство предназначено для мгновенного аппаратного умножения тензорных матриц и обработки многомерных контекстных данных с помощью 6-осевого пространственного синтеза интерференции инфракрасного волнового фронта внутри трехмерной геометрической структуры ядра.
+Суть технологии: Гибридный когерентно-оптический и бозонный тензорный процессор на базе монокристаллического алмазного куба типа IIa размером 1,0 мм, работающий при комнатной температуре. В непрерывном режиме (Lite) ядро выступает линейным аналоговым волновым ускорителем на 6-осевой ИК-интерференции (1560 нм). В импульсном режиме 50 фс (Pro) пиковая мощность в центральной пучности выходит на порог керровской нелинейности для бозонных взаимодействий на непрерывных переменных.
 
 **Разработано и спроектировано:** deadhead (Engineering Bureau 13/13) & Gemini Pro (Google AI)
 
